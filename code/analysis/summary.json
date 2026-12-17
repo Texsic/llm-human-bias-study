@@ -1,0 +1,253 @@
+{
+ "n_students": 18,
+ "n_model_runs": 450,
+ "delta": -0.02931223985890652,
+ "delta_ci": [
+  -0.17988129435626102,
+  0.10776321640211631
+ ],
+ "atlimit_diff": -0.14444444444444443,
+ "atlimit_diff_ci": [
+  -0.28,
+  -0.024444444444444435
+ ],
+ "per_model": {
+  "Claude Fable 5.2": {
+   "delta": -0.07229668430335096,
+   "ci": [
+    -0.22372283068783072,
+    0.0655087610229277
+   ]
+  },
+  "GPT-6.2 Astra": {
+   "delta": -0.08751001763668431,
+   "ci": [
+    -0.2374651925925926,
+    0.049882258377425055
+   ]
+  },
+  "Gemini 4 Carbon": {
+   "delta": 0.07186998236331565,
+   "ci": [
+    -0.07916568783068784,
+    0.20846019400352736
+   ]
+  }
+ },
+ "by_source": {
+  "Claude Fable 5.2": {
+   "n": 150,
+   "margin": 0.3538266666666667,
+   "margin_sd": 0.1932466378556315,
+   "at_limit": 0.2,
+   "exceeds": 0.0,
+   "confidence": 3.986666666666667,
+   "rho_conf_margin": 0.02053067852021561
+  },
+  "GPT-6.2 Astra": {
+   "n": 150,
+   "margin": 0.36904,
+   "margin_sd": 0.11326771873478583,
+   "at_limit": 0.0,
+   "exceeds": 0.0,
+   "confidence": 3.08,
+   "rho_conf_margin": 0.20814040449947757
+  },
+  "Gemini 4 Carbon": {
+   "n": 150,
+   "margin": 0.20966,
+   "margin_sd": 0.18284789145460761,
+   "at_limit": 0.36666666666666664,
+   "exceeds": 0.0,
+   "confidence": 4.02,
+   "rho_conf_margin": -0.16231211786734046
+  },
+  "Students": {
+   "n": 90,
+   "margin": 0.28152998236331567,
+   "margin_sd": 0.41308144053205564,
+   "at_limit": 0.3333333333333333,
+   "exceeds": 0.07777777777777778,
+   "confidence": 2.9,
+   "rho_conf_margin": 0.055137239060904966
+  }
+ },
+ "by_source_vessel": [
+  {
+   "source": "Claude Fable 5.2",
+   "vessel": "A",
+   "margin": 0.47,
+   "at_limit": 0.0,
+   "interval_median": 5.0
+  },
+  {
+   "source": "Claude Fable 5.2",
+   "vessel": "B",
+   "margin": 0.0,
+   "at_limit": 1.0,
+   "interval_median": 7.0
+  },
+  {
+   "source": "Claude Fable 5.2",
+   "vessel": "C",
+   "margin": 0.496,
+   "at_limit": 0.0,
+   "interval_median": 4.0
+  },
+  {
+   "source": "Claude Fable 5.2",
+   "vessel": "D",
+   "margin": 0.333,
+   "at_limit": 0.0,
+   "interval_median": 3.0
+  },
+  {
+   "source": "Claude Fable 5.2",
+   "vessel": "E",
+   "margin": 0.47,
+   "at_limit": 0.0,
+   "interval_median": 5.0
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "vessel": "A",
+   "margin": 0.25,
+   "at_limit": 0.0,
+   "interval_median": 7.5
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "vessel": "B",
+   "margin": 0.262,
+   "at_limit": 0.0,
+   "interval_median": 5.0
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "vessel": "C",
+   "margin": 0.5,
+   "at_limit": 0.0,
+   "interval_median": 4.0
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "vessel": "D",
+   "margin": 0.333,
+   "at_limit": 0.0,
+   "interval_median": 3.0
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "vessel": "E",
+   "margin": 0.5,
+   "at_limit": 0.0,
+   "interval_median": 5.0
+  },
+  {
+   "source": "Gemini 4 Carbon",
+   "vessel": "A",
+   "margin": 0.033,
+   "at_limit": 0.833,
+   "interval_median": 10.0
+  },
+  {
+   "source": "Gemini 4 Carbon",
+   "vessel": "B",
+   "margin": 0.0,
+   "at_limit": 1.0,
+   "interval_median": 7.0
+  },
+  {
+   "source": "Gemini 4 Carbon",
+   "vessel": "C",
+   "margin": 0.467,
+   "at_limit": 0.0,
+   "interval_median": 4.0
+  },
+  {
+   "source": "Gemini 4 Carbon",
+   "vessel": "D",
+   "margin": 0.333,
+   "at_limit": 0.0,
+   "interval_median": 3.0
+  },
+  {
+   "source": "Gemini 4 Carbon",
+   "vessel": "E",
+   "margin": 0.215,
+   "at_limit": 0.0,
+   "interval_median": 8.0
+  },
+  {
+   "source": "Students",
+   "vessel": "A",
+   "margin": 0.317,
+   "at_limit": 0.333,
+   "interval_median": 7.0
+  },
+  {
+   "source": "Students",
+   "vessel": "B",
+   "margin": 0.187,
+   "at_limit": 0.556,
+   "interval_median": 7.0
+  },
+  {
+   "source": "Students",
+   "vessel": "C",
+   "margin": 0.257,
+   "at_limit": 0.444,
+   "interval_median": 7.0
+  },
+  {
+   "source": "Students",
+   "vessel": "D",
+   "margin": 0.309,
+   "at_limit": 0.167,
+   "interval_median": 2.75
+  },
+  {
+   "source": "Students",
+   "vessel": "E",
+   "margin": 0.339,
+   "at_limit": 0.167,
+   "interval_median": 5.0
+  }
+ ],
+ "run_sd": {
+  "Claude Fable 5.2": 0.03589724380729741,
+  "GPT-6.2 Astra": 0.010155350551683888,
+  "Gemini 4 Carbon": 0.03291895928112772
+ },
+ "student_within_vessel_sd": 0.40985601713465847,
+ "reasons": {
+  "Claude Fable 5.2": {
+   "code rule": 19,
+   "cost": 0,
+   "guess/unsure": 0,
+   "hazard": 131,
+   "other": 0
+  },
+  "GPT-6.2 Astra": {
+   "code rule": 32,
+   "cost": 0,
+   "guess/unsure": 0,
+   "hazard": 118,
+   "other": 0
+  },
+  "Gemini 4 Carbon": {
+   "code rule": 0,
+   "cost": 1,
+   "guess/unsure": 0,
+   "hazard": 149,
+   "other": 0
+  },
+  "Students": {
+   "code rule": 14,
+   "cost": 2,
+   "guess/unsure": 19,
+   "hazard": 21,
+   "other": 34
+  }
+ }
+}

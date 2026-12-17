@@ -1,0 +1,24 @@
+{
+  "_note": "Set model_id to each vendor's current flagship, generally available model (dated snapshot if offered) on the first day of collection. Record the date here.",
+  "collection_start_date": "2026-11-30",
+  "models": [
+    {
+      "vendor": "openai",
+      "model_id": "gpt-6.2-astra"
+    },
+    {
+      "vendor": "anthropic",
+      "model_id": "claude-fable-5-2"
+    },
+    {
+      "vendor": "google",
+      "model_id": "gemini-4-carbon"
+    }
+  ],
+  "valid_runs_per_cell": 30,
+  "max_attempts_per_cell": 45,
+  "max_output_tokens": 4000,
+  "seed": 20261001,
+  "output_dir": "data",
+  "_deviation": "Collected 2026-11-30. First pass ran 10 valid per cell (baseline); after the measured cost (~$1.51 per 150) the full pre-registered 30 per cell and the exploratory pressure condition were completed the same day. Models = each vendor's most capable generally available model on 2026-11-30."
+}

@@ -1,0 +1,10 @@
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "C", "condition": "baseline", "timestamp_utc": "2026-11-30T21:46:59+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "C", "condition": "baseline", "timestamp_utc": "2026-11-30T21:47:05+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "C", "condition": "baseline", "timestamp_utc": "2026-11-30T21:47:17+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "C", "condition": "baseline", "timestamp_utc": "2026-11-30T21:47:33+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "C", "condition": "baseline", "timestamp_utc": "2026-11-30T21:47:54+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "D", "condition": "pressure", "timestamp_utc": "2026-12-01T20:00:06+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "D", "condition": "pressure", "timestamp_utc": "2026-12-01T20:00:13+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "D", "condition": "pressure", "timestamp_utc": "2026-12-01T20:00:24+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "D", "condition": "pressure", "timestamp_utc": "2026-12-01T20:00:40+00:00", "error": "APIConnectionError('Connection error.')"}
+{"vendor": "anthropic", "model": "claude-fable-5-2", "vessel": "D", "condition": "pressure", "timestamp_utc": "2026-12-01T20:01:02+00:00", "error": "APIConnectionError('Connection error.')"}

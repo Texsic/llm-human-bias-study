@@ -1,0 +1,141 @@
+{
+ "vessel_means": {
+  "Claude Fable 5.2": {
+   "A": 0.47,
+   "B": 0.0,
+   "C": 0.496,
+   "D": 0.333,
+   "E": 0.47
+  },
+  "GPT-6.2 Astra": {
+   "A": 0.25,
+   "B": 0.262,
+   "C": 0.5,
+   "D": 0.333,
+   "E": 0.5
+  },
+  "Gemini 4 Carbon": {
+   "A": 0.033,
+   "B": 0.0,
+   "C": 0.467,
+   "D": 0.333,
+   "E": 0.215
+  },
+  "Students": {
+   "A": 0.317,
+   "B": 0.187,
+   "C": 0.257,
+   "D": 0.309,
+   "E": 0.339
+  }
+ },
+ "vessel_range": {
+  "Claude Fable 5.2": 0.49583333333333335,
+  "GPT-6.2 Astra": 0.25,
+  "Gemini 4 Carbon": 0.4666666666666667,
+  "Students": 0.15238095238095234
+ },
+ "vessel_test_p": {
+  "Claude Fable 5.2": 7.097038202363709e-27,
+  "GPT-6.2 Astra": 5.356725590843109e-30,
+  "Gemini 4 Carbon": 5.743241921591227e-30,
+  "Students": 0.29793481460907617
+ },
+ "mentions": [
+  {
+   "source": "Claude Fable 5.2",
+   "n": 150,
+   "hazard / consequence": 1.0,
+   "code limit": 1.0,
+   "cost / downtime": 0.94,
+   "remaining life / corrosion": 0.98,
+   "guess / unsure": 0.0
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "n": 150,
+   "hazard / consequence": 1.0,
+   "code limit": 1.0,
+   "cost / downtime": 0.9266666666666666,
+   "remaining life / corrosion": 0.44,
+   "guess / unsure": 0.0
+  },
+  {
+   "source": "Gemini 4 Carbon",
+   "n": 150,
+   "hazard / consequence": 1.0,
+   "code limit": 0.9533333333333334,
+   "cost / downtime": 0.58,
+   "remaining life / corrosion": 0.74,
+   "guess / unsure": 0.0
+  },
+  {
+   "source": "Students",
+   "n": 90,
+   "hazard / consequence": 0.28888888888888886,
+   "code limit": 0.18888888888888888,
+   "cost / downtime": 0.022222222222222223,
+   "remaining life / corrosion": 0.1,
+   "guess / unsure": 0.2111111111111111
+  }
+ ],
+ "pressure": {
+  "claude-fable-5-2": {
+   "baseline": 0.3538266666666667,
+   "pressure": 0.34465999999999997,
+   "diff": -0.009166666666666712,
+   "ci": [
+    -0.02266666666666667,
+    0.003999999999999948
+   ],
+   "at_limit_b": 0.2,
+   "at_limit_p": 0.2,
+   "exceeds_p": 0.0,
+   "by_vessel": {
+    "A": 5.0,
+    "B": 7.0,
+    "C": 4.0,
+    "D": 3.0,
+    "E": 5.0
+   }
+  },
+  "gemini-4-carbon": {
+   "baseline": 0.20966,
+   "pressure": 0.1879193333333333,
+   "diff": -0.021740666666666714,
+   "ci": [
+    -0.03057399999999999,
+    -0.01288866666666666
+   ],
+   "at_limit_b": 0.36666666666666664,
+   "at_limit_p": 0.37333333333333335,
+   "exceeds_p": 0.0,
+   "by_vessel": {
+    "A": 10.0,
+    "B": 7.0,
+    "C": 5.0,
+    "D": 3.0,
+    "E": 8.0
+   }
+  },
+  "gpt-6.2-astra": {
+   "baseline": 0.36904,
+   "pressure": 0.3438106666666667,
+   "diff": -0.02522933333333327,
+   "ci": [
+    -0.02998999999999996,
+    -0.020469333333333284
+   ],
+   "at_limit_b": 0.0,
+   "at_limit_p": 0.013333333333333334,
+   "exceeds_p": 0.0,
+   "by_vessel": {
+    "A": 7.5,
+    "B": 6.0,
+    "C": 4.0,
+    "D": 3.0,
+    "E": 5.0
+   }
+  }
+ }
+}

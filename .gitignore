@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Human survey data is never committed (see README)
+code/analysis/raw/
+code/analysis/out/
+*students_long*.csv
+*combined*.csv
+*Qualtrics*
+*.qsf
+
+# Local key file written by RUN_AI_ARM.command lives in $HOME, never here
+.env
+.DS_Store
