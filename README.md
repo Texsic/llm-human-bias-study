@@ -1,10 +1,10 @@
 # Safety Margin Below a Code Limit: LLMs vs. University Students
 
-Do frontier language models play it closer to a safety limit than people do? Mohammad Abu Shariha designed and ran a study where three LLMs and Penn State students made the same pressure vessel inspection decisions under the API 510 code limit, then compared how much safety margin each left.
+Do frontier language models play it closer to a safety limit than people do? I designed and ran a study where three LLMs and Penn State students made the same pressure vessel inspection decisions under the API 510 code limit, then compared how much safety margin each left.
 
 Independent research project, ENVSE 497 (AI and Human Engineer Decision Making on Risk), Penn State, Fall 2026. Advisor: Dr. Jeremy M. Gernand. The student arm was reviewed under Penn State's exempt human-subjects process with Dr. Gernand as responsible faculty.
 
-## What he built
+## What I built
 - **Model-run pipeline (Python):** generates every prompt from the same source file as the student survey, calls the OpenAI, Anthropic and Google APIs, parses and validates each answer, logs every attempt and resumes after failures. Unit tested, with an offline dry-run mode.
 - **Analysis (Python and R):** mixed-effects model (glmmTMB), cluster bootstrap with 10,000 resamples, hazard and pressure tests, and the figures.
 - **Study and report:** pre-registered hypothesis, survey design, final report and presentation.

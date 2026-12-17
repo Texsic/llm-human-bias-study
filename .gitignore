@@ -11,6 +11,6 @@ code/analysis/out/
 *Qualtrics*
 *.qsf
 
-# Local key file written by RUN_AI_ARM.command lives in $HOME, never here
+# API keys come from environment variables and are never committed
 .env
 .DS_Store
